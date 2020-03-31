@@ -1,1 +1,3 @@
 retrofit-json-converter is an android library for retrofit with which you can convert the json response with the [json api specification](https://jsonapi.org/)
+
+In recent years, the Rest architecture has been widely adopted for the exchange of information between web services and clients (client-server). JsonApi is a standard that works over HTTP; it was created to help define a more consistent response standard within the development team to increase productivity and efficiency; Thus reducing the number of requests and the size of the data packets transported between the client and the server.
