@@ -55,3 +55,5 @@ __JsonApi__ ([see Json Api specification](https://jsonapi.org/))
   ]
 }
 ```
+
+At first glance it is a little more complicated to work with the jsonapi responses trying to keep the data concentrated in a single hierarchically organized object.
